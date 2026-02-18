@@ -1,0 +1,45 @@
+.split-pane-container {
+    display: flex;
+    background: #1e293b;
+    position: relative;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.pane {
+    height: 100%;
+    position: relative;
+}
+
+.left-pane {
+    background: #0f172a;
+    transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.right-pane {
+    background: #111827;
+    transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.resizer {
+    position: relative;
+    transition: all 0.2s;
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.resizer:hover,
+.resizer.is-resizing {
+    background: rgba(99, 102, 241, 0.3);
+}
+
+.resizer-handle {
+    transition: all 0.2s;
+}
+
+.resizer:hover .resizer-handle,
+.resizer.is-resizing .resizer-handle {
+    background: #6366f1;
+    height: 60px;
+    box-shadow: 0 0 15px rgba(99, 102, 241, 0.6);
+}
